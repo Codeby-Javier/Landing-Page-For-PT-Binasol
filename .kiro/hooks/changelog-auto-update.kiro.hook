@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "name": "Auto Update Changelog",
+  "description": "Automatically updates CHANGELOG.md when source files are modified",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*.ts",
+      "*.tsx",
+      "*.html",
+      "*.css",
+      "*.json",
+      "*.md"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Update the CHANGELOG.md file to document the recent changes made to the edited files. Add a new entry under [Unreleased] section describing what was changed in the file that was just edited. Keep the format consistent with existing entries. Do not include dates or timestamps in the changelog entries."
+  }
+}

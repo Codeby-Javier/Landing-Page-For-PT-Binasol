@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Product Links</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #ff751f;
+            padding-bottom: 10px;
+        }
+        .category {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .category h2 {
+            color: #ff751f;
+            margin-top: 0;
+        }
+        .product-link {
+            display: block;
+            padding: 12px;
+            margin: 8px 0;
+            background: #f8f9fa;
+            border-left: 4px solid #ff751f;
+            text-decoration: none;
+            color: #333;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        .product-link:hover {
+            background: #ff751f;
+            color: white;
+            transform: translateX(5px);
+        }
+        .product-id {
+            display: inline-block;
+            background: #ff751f;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-right: 10px;
+        }
+        .instructions {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .instructions h3 {
+            margin-top: 0;
+            color: #856404;
+        }
+        .instructions ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .instructions li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Test Product Links - PT Binasol</h1>
+    
+    <div class="instructions">
+        <h3>📋 Instruksi Test:</h3>
+        <ol>
+            <li>Pastikan dev server berjalan di <strong>http://localhost:5174</strong></li>
+            <li>Buka <strong>Browser Console</strong> (tekan F12)</li>
+            <li>Klik link produk di bawah</li>
+            <li>Verifikasi nama produk yang muncul <strong>SESUAI</strong> dengan yang diklik</li>
+            <li>Lihat console log untuk debug info</li>
+            <li>Test tombol: Zoom, Slide, Cart, WhatsApp</li>
+        </ol>
+        <p><strong>⚠️ Jika produk masih salah:</strong> Tekan <strong>Ctrl+F5</strong> untuk hard refresh!</p>
+    </div>
+
+    <div class="category">
+        <h2>🏥 Alat Medis (IDs 9-14)</h2>
+        <a href="http://localhost:5174/retail/product/9" class="product-link" target="_blank">
+            <span class="product-id">ID 9</span>
+            Digital Blood Pressure Monitor - Rp 450.000
+        </a>
+        <a href="http://localhost:5174/retail/product/10" class="product-link" target="_blank">
+            <span class="product-id">ID 10</span>
+            Thermometer Digital Infrared - Rp 275.000
+        </a>
+        <a href="http://localhost:5174/retail/product/11" class="product-link" target="_blank">
+            <span class="product-id">ID 11</span>
+            Pulse Oximeter Professional - Rp 325.000
+        </a>
+        <a href="http://localhost:5174/retail/product/12" class="product-link" target="_blank">
+            <span class="product-id">ID 12</span>
+            Glucose Meter Kit - Rp 385.000
+        </a>
+        <a href="http://localhost:5174/retail/product/13" class="product-link" target="_blank">
+            <span class="product-id">ID 13</span>
+            Nebulizer Portable - Rp 550.000
+        </a>
+        <a href="http://localhost:5174/retail/product/14" class="product-link" target="_blank">
+            <span class="product-id">ID 14</span>
+            Massage Gun Therapy - Rp 425.000
+        </a>
+    </div>
+
+    <div class="category">
+        <h2>🛍️ Usaha Kecantikan (IDs 21-26)</h2>
+        <a href="http://localhost:5174/retail/product/21" class="product-link" target="_blank">
+            <span class="product-id">ID 21</span>
+            Facial Cleanser Luxury - Rp 185.000
+        </a>
+        <a href="http://localhost:5174/retail/product/22" class="product-link" target="_blank">
+            <span class="product-id">ID 22</span>
+            Moisturizer Cream Premium - Rp 225.000
+        </a>
+        <a href="http://localhost:5174/retail/product/23" class="product-link" target="_blank">
+            <span class="product-id">ID 23</span>
+            Serum Vitamin C - Rp 275.000
+        </a>
+        <a href="http://localhost:5174/retail/product/24" class="product-link" target="_blank">
+            <span class="product-id">ID 24</span>
+            Face Mask Sheet Set - Rp 145.000
+        </a>
+        <a href="http://localhost:5174/retail/product/25" class="product-link" target="_blank">
+            <span class="product-id">ID 25</span>
+            Lip Balm Organic - Rp 95.000
+        </a>
+        <a href="http://localhost:5174/retail/product/26" class="product-link" target="_blank">
+            <span class="product-id">ID 26</span>
+            Eye Cream Anti-Aging - Rp 325.000
+        </a>
+    </div>
+
+    <div class="category">
+        <h2>🌸 Fragrance (IDs 1-8)</h2>
+        <a href="http://localhost:5174/retail/product/1" class="product-link" target="_blank">
+            <span class="product-id">ID 1</span>
+            Luxury Aromatherapy Essential Oil - Rp 299.000
+        </a>
+        <a href="http://localhost:5174/retail/product/2" class="product-link" target="_blank">
+            <span class="product-id">ID 2</span>
+            Premium Rose Perfume - Rp 450.000
+        </a>
+        <a href="http://localhost:5174/retail/product/3" class="product-link" target="_blank">
+            <span class="product-id">ID 3</span>
+            Lavender Body Mist - Rp 199.000
+        </a>
+    </div>
+
+    <div class="category">
+        <h2>💪 Alat Kebugaran (IDs 15-20)</h2>
+        <a href="http://localhost:5174/retail/product/15" class="product-link" target="_blank">
+            <span class="product-id">ID 15</span>
+            Adjustable Dumbbell Set - Rp 1.200.000
+        </a>
+        <a href="http://localhost:5174/retail/product/16" class="product-link" target="_blank">
+            <span class="product-id">ID 16</span>
+            Yoga Mat Premium - Rp 275.000
+        </a>
+        <a href="http://localhost:5174/retail/product/17" class="product-link" target="_blank">
+            <span class="product-id">ID 17</span>
+            Resistance Band Set - Rp 185.000
+        </a>
+    </div>
+
+    <script>
+        console.log('🧪 TEST PAGE LOADED');
+        console.log('📍 Dev Server: http://localhost:5174');
+        console.log('📋 Klik link produk untuk test');
+        console.log('⚠️ Jika produk salah, tekan Ctrl+F5 untuk hard refresh!');
+    </script>
+</body>
+</html>
